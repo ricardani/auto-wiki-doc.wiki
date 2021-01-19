@@ -1,7 +1,7 @@
 * [Api](https://github.com/ricardani/auto-wiki-doc/wiki/Api)
 * [Home](https://github.com/ricardani/auto-wiki-doc/wiki/Home)
-* acceptance
-	* [Functional Tests](https://github.com/ricardani/auto-wiki-doc/wiki/Functional-Tests)
+* Acceptance Tests
+	* [Acceptance Tests](https://github.com/ricardani/auto-wiki-doc/wiki/Acceptance-Tests)
 	* module1
 		* [Name of the group 1.1](https://github.com/ricardani/auto-wiki-doc/wiki/Name-of-the-group-1.1)
 		* [Name of the group](https://github.com/ricardani/auto-wiki-doc/wiki/Name-of-the-group)
@@ -12,3 +12,6 @@
 	* module4
 		* module5
 			* [Name of the group 5](https://github.com/ricardani/auto-wiki-doc/wiki/Name-of-the-group-5)
+* important stuff
+	* [happiness](https://github.com/ricardani/auto-wiki-doc/wiki/happiness)
+	* [money](https://github.com/ricardani/auto-wiki-doc/wiki/money)
