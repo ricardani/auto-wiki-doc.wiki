@@ -12,6 +12,5 @@
 	* module4
 		* module5
 			* [Name of the group 5](https://github.com/ricardani/auto-wiki-doc/wiki/Name-of-the-group-5)
-* important stuff
-	* [happiness](https://github.com/ricardani/auto-wiki-doc/wiki/happiness)
-	* [money](https://github.com/ricardani/auto-wiki-doc/wiki/money)
+* more-docs
+	* [doc1](https://github.com/ricardani/auto-wiki-doc/wiki/doc1)
