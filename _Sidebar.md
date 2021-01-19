@@ -1,6 +1,7 @@
+* [Api](https://github.com/ricardani/auto-wiki-doc/wiki/Api)
 * [Home](https://github.com/ricardani/auto-wiki-doc/wiki/Home)
 * acceptance
-	* [acceptance](https://github.com/ricardani/auto-wiki-doc/wiki/acceptance)
+	* [Functional Tests](https://github.com/ricardani/auto-wiki-doc/wiki/Functional-Tests)
 	* module1
 		* [Name of the group 1.1](https://github.com/ricardani/auto-wiki-doc/wiki/Name-of-the-group-1.1)
 		* [Name of the group](https://github.com/ricardani/auto-wiki-doc/wiki/Name-of-the-group)
