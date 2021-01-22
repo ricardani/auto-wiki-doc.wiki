@@ -1,18 +1,18 @@
 * [Api](https://github.com/ricardani/auto-wiki-doc/wiki/Api)
 * [Home](https://github.com/ricardani/auto-wiki-doc/wiki/Home)
 * acceptance-tests
-	* [table-of-contents](https://github.com/ricardani/auto-wiki-doc/wiki/table-of-contents)
+	* [Table Of Contents](https://github.com/ricardani/auto-wiki-doc/wiki/table-of-contents)
 	* module1
-		* [Name-of-the-group-1.1](https://github.com/ricardani/auto-wiki-doc/wiki/module1-Name-of-the-group-1.1)
-		* [Name-of-the-group](https://github.com/ricardani/auto-wiki-doc/wiki/module1-Name-of-the-group)
+		* [Name Of The Group 1.1](https://github.com/ricardani/auto-wiki-doc/wiki/module1-Name-of-the-group-1.1)
+		* [Name Of The Group](https://github.com/ricardani/auto-wiki-doc/wiki/module1-Name-of-the-group)
 	* module2
-		* [Name-of-the-group-2](https://github.com/ricardani/auto-wiki-doc/wiki/module2-Name-of-the-group-2)
+		* [Name Of The Group 2](https://github.com/ricardani/auto-wiki-doc/wiki/module2-Name-of-the-group-2)
 		* module3
-			* [Name-of-the-group-3](https://github.com/ricardani/auto-wiki-doc/wiki/module2-module3-Name-of-the-group-3)
+			* [Name Of The Group 3](https://github.com/ricardani/auto-wiki-doc/wiki/module2-module3-Name-of-the-group-3)
 	* module4
 		* module5
-			* [Name-of-the-group-5](https://github.com/ricardani/auto-wiki-doc/wiki/module4-module5-Name-of-the-group-5)
+			* [Name Of The Group 5](https://github.com/ricardani/auto-wiki-doc/wiki/module4-module5-Name-of-the-group-5)
 	* module6
-		* [Name-of-the-group](https://github.com/ricardani/auto-wiki-doc/wiki/module6-Name-of-the-group)
+		* [Name Of The Group](https://github.com/ricardani/auto-wiki-doc/wiki/module6-Name-of-the-group)
 * more-docs
-	* [doc1](https://github.com/ricardani/auto-wiki-doc/wiki/doc1)
+	* [Doc1](https://github.com/ricardani/auto-wiki-doc/wiki/doc1)
