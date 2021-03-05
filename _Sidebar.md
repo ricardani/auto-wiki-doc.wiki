@@ -1,4 +1,4 @@
-* [Api](https://github.com/ricardani/auto-wiki-doc/wiki/Api)
+* [API](https://github.com/ricardani/auto-wiki-doc/wiki/API)
 * [Home](https://github.com/ricardani/auto-wiki-doc/wiki/Home)
 * [Test Image](https://github.com/ricardani/auto-wiki-doc/wiki/Test-Image)
 * [Test](https://github.com/ricardani/auto-wiki-doc/wiki/test)
