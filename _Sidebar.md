@@ -1,5 +1,6 @@
 * [API](https://github.com/ricardani/auto-wiki-doc/wiki/API)
 * [Home](https://github.com/ricardani/auto-wiki-doc/wiki/Home)
+* [New Test](https://github.com/ricardani/auto-wiki-doc/wiki/New-Test)
 * [Test Image](https://github.com/ricardani/auto-wiki-doc/wiki/Test-Image)
 * Acceptance Tests
 	* [Table Of Contents](https://github.com/ricardani/auto-wiki-doc/wiki/table-of-contents)
